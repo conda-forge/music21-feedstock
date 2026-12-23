@@ -1,6 +1,6 @@
 {% set python_min = "3.11" %}
 {% set name = "music21" %}
-{% set version = "10.5.2" %}
+{% set version = "10.5.3" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 4497ddf0383e5c920d434032c28bc98488c80218aa9deeb037fd626453086647
+  sha256: 219c916e9ca6a3b14f0228d60db89f818de66e62248f05bbdb2b33152cda7baf
 
 build:
   noarch: python
